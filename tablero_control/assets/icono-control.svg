@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Ícono de la pestaña: Tablero de Control de Dirección (indicador / velocímetro) sobre gris pizarra. -->
+  <rect width="512" height="512" rx="112" fill="#1e293b"/>
+  <path d="M100 340a156 156 0 0 1 312 0" fill="none" stroke="#ffffff" stroke-width="42" stroke-linecap="round"/>
+  <path d="M256 340L344 226" stroke="#f5b740" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="256" cy="340" r="36" fill="#ffffff"/>
+</svg>
